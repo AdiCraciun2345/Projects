@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Registration Form</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <main>
+            <div class="signUp-login-switch">
+                    <button type="button" id="btn-signup" class="signup active">Sign Up</button>
+                    <button type="button" id="btn-login" class="login">Login</button>
+            </div>
+
+            <div id="signUp-container">
+              <form action="" method="post">
+
+                <h1>Create your account</h1>
+                <p>Create a free account to continue on our platform.</p>
+
+                <div class="email-field">
+                    <label for="email-signup">Email</label>
+                    <input type="email" name="email" id="email-signup" placeholder="Ex: user@example.com" required>
+                </div>
+
+                <div class="password-field">
+                    <label for="password-signup">Password</label>
+                    <input type="password" name="password" id="password-signup" placeholder="Password" required>
+                </div>
+
+                <div class="confirm-password-field">
+                    <label for="confirm-password-signup">Confirm Password</label>
+                    <input type="password" name="confirm-password" id="confirm-password-signup" placeholder="Confirm your password" required>
+                </div>
+
+                    <input type="checkbox" name="terms" id="terms" required>
+                    <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                
+                <div class="btn">
+                    <button class="submit" type="submit">Continue</button>
+                    <button class="login-with-google" type="button">Continue with Google</button>
+                </div>
+
+              </form>
+            </div>
+
+            <div id="login-container">
+                <form action="" method="post">
+
+                <h1>Log In</h1>
+                <p>Enter your credentials to log in to our platform.</p>
+
+                <div class="email-field-login">
+                    <label for="email-login">Email</label>
+                    <input type="email" name="email" id="email-login" placeholder="Ex: user@example.com" required>
+                </div>
+
+                <div class="password-field-login">
+                    <label for="password-login">Password</label>
+                    <input type="password" name="password" id="password-login" placeholder="Password" required>
+                </div>
+            
+                <div class="btn">
+                    <button class="submit" type="submit">Continue</button>
+                    <button class="login-with-google" type="button">Continue with Google</button>
+                </div>
+
+              </form>
+            </div>
+        </main>
+
+    </body>
+</html>
