@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logare și Înregistrare</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>MAGAZIN</h1>
+
+        <form> 
+            <h2>Creează un cont nou</h2>
+            <p>Completează datele de mai jos pentru a te înregistra</p>
+
+            <div id="name-container">
+              <input type="text" id="nume" name="name" placeholder="Nume" required>
+              <input type="text" id="prenume" name="prenume" placeholder="Prenume" required>
+            </div>
+
+            <div id="email-container">
+              <input type="email" id="email" name="email" placeholder="Adresă de e-mail" required>
+            </div>
+
+            <div id="phone-container">
+              <input type="tel" id="phone" name="phone" placeholder="Număr de telefon" required>
+            </div>
+
+            <div id="password-container">
+              <input type="password" id="password" name="password" placeholder="Parola" required>
+              <button type="button" id="togglePassword">Arată/Ascunde</button>
+            </div>
+
+            <div id="term-container">
+              <input type="checkbox" id="termenii" name="termenii" value="yes" required>
+              <label for="termenii">Sunt de acord cu Termenii si condițiile</label>
+            </div>
+
+            <div id="news-container">
+              <input type="checkbox" id="news" name="news" value="yes">
+              <label for="news">Vreau să primesc oferte și noutăți pe e-mail</label>
+            </div>
+
+            <input type="submit" value="Creează cont">
+            
+            
+        </form>
+
+        <div id="divider">
+           <span>sau continuă cu</span> 
+        </div>
+
+        <div id="social-container">
+            <button type="button" class="social-btn">
+                <strong>G</strong> Google
+            </button>
+            <button type="button" class="social-btn">
+                 Apple
+            </button>
+        </div>
+
+        <p id="login-redirect">
+            Ai deja un cont? <a href="#">Autentifică-te</a>
+        </p>
+    </main>
+
+</body>
+</html>

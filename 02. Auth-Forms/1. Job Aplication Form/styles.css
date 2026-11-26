@@ -1,0 +1,142 @@
+/* 1. Resetare generală și font modern */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 2. Containerul formularului (Centrat și elegant) */
+.container {
+  background-color: #ffffff;
+  padding: 40px; /* Redus de la 100px pentru a arăta mai bine pe orice ecran */
+  max-width: 500px;
+  width: 100%;
+  margin: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Umbră mai fină și modernă */
+  border-radius: 12px;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* 3. Gruparea elementelor (Spațiere și aliniere sub text) */
+form p {
+  display: flex;
+  flex-direction: column; 
+  margin-bottom: 20px; /* Spațiu generos între secțiuni */
+}
+
+form label {
+  margin-bottom: 8px;    
+  font-weight: 600;
+  color: #444;
+  font-size: 14px;
+}
+
+/* 4. Stilizarea unitară a tuturor căsuțelor */
+input[type="text"], 
+input[type="email"], 
+select, 
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  transition: all 0.3s ease; /* Animație fină la focus/validare */
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical; /* Permite redimensionarea doar pe verticală */
+}
+
+/* 5. Validări și Stări Focus */
+input:focus, 
+select:focus, 
+textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+/* Cerința 12: Schimbare bordură la :valid (doar dacă sunt completate) */
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: #28a745;
+}
+
+/* Afișează roșu doar dacă utilizatorul a greșit introducerea datelor */
+input:invalid:not(:placeholder-shown), 
+select:invalid:not(:placeholder-shown), 
+textarea:invalid:not(:placeholder-shown) {
+  border-color: #dc3545;
+}
+
+/* 6. Secțiunea Availability (Radio Buttons) */
+.radio-group {
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+.radio-group legend {
+  font-weight: 600;
+  padding: 0 10px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Aranjarea radio-urilor pe rând, nu sub text */
+.radio-group label {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 0;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 6px;
+  cursor: pointer;
+  accent-color: #007bff; /* Schimbă culoarea nativă a cercului în albastru */
+}
+
+/* Cerința 19: Schimbă culoarea label-ului la selectare */
+input[type="radio"]:checked + label {
+  color: #007bff; 
+  font-weight: 600; 
+}       
+
+/* 7. Butonul de Submit */
+button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3; /* Un albastru mai închis la hover */
+}
